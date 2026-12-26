@@ -74,7 +74,7 @@ I'm a curious person who enjoys trying different things and discovering new poss
 
 ### 🤝 Let's Connect
 
-- **LinkedIn:** [Kunal Goswami](https://www.linkedin.com/in/kunal-bug)
+- **LinkedIn:** [@kunal-bug](https://www.linkedin.com/in/kunal-bug)
 - **Portfolio:** [portfolio.faultyme.com](https://portfolio.faultyme.com)
 - **GitHub:** [@kunal-bug](https://github.com/kunal-bug)
 
