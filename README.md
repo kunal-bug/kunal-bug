@@ -74,9 +74,9 @@ I'm a curious person who enjoys trying different things and discovering new poss
 
 ### 🤝 Let's Connect
 
-- **LinkedIn:** [@kunal-bug](https://www.linkedin.com/in/kunal-bug)
-- **Portfolio:** [@bug.kunal](https://faultyme.com)
-- **GitHub:** [@kunal-bug](https://github.com/kunal-bug)
+- **LinkedIn:** <a href="https://www.linkedin.com/in/kunal-bug" target="_blank" rel="noopener noreferrer">@kunal-bug</a>
+- **Portfolio:** <a href="https://faultyme.com" target="_blank" rel="noopener noreferrer">@bug.kunal</a>
+- **GitHub:** <a href="https://github.com/kunal-bug" target="_blank" rel="noopener noreferrer">@kunal-bug</a>
 
 ---
 
